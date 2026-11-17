@@ -1,0 +1,214 @@
+{
+ "as_of": "2026-09-30",
+ "window_years": 10,
+ "cohort": [
+  2010,
+  2016
+ ],
+ "overdispersion": {
+  "phi": 2.65,
+  "tau2": 0.0392
+ },
+ "multipliers": {
+  "program": {
+   "reference": "7a",
+   "levels": [
+    {
+     "level": "7a",
+     "multiplier": 1.0,
+     "loans": 323012
+    },
+    {
+     "level": "504",
+     "multiplier": 0.3,
+     "loans": 43338
+    }
+   ]
+  },
+  "sector": {
+   "reference": "Retail trade",
+   "levels": [
+    {
+     "level": "Wholesale trade",
+     "multiplier": 1.04,
+     "loans": 21174
+    },
+    {
+     "level": "Arts, entertainment, recreation",
+     "multiplier": 1.03,
+     "loans": 9459
+    },
+    {
+     "level": "Accommodation and food services",
+     "multiplier": 1.02,
+     "loans": 46857
+    },
+    {
+     "level": "Retail trade",
+     "multiplier": 1.0,
+     "loans": 50967
+    },
+    {
+     "level": "Transportation and warehousing",
+     "multiplier": 0.98,
+     "loans": 16542
+    },
+    {
+     "level": "Mining, oil and gas",
+     "multiplier": 0.94,
+     "loans": 1028
+    },
+    {
+     "level": "Construction",
+     "multiplier": 0.93,
+     "loans": 35198
+    },
+    {
+     "level": "Manufacturing",
+     "multiplier": 0.87,
+     "loans": 32486
+    },
+    {
+     "level": "Administrative and support services",
+     "multiplier": 0.82,
+     "loans": 15531
+    },
+    {
+     "level": "Other services",
+     "multiplier": 0.81,
+     "loans": 31794
+    },
+    {
+     "level": "Information",
+     "multiplier": 0.81,
+     "loans": 4437
+    },
+    {
+     "level": "Educational services",
+     "multiplier": 0.76,
+     "loans": 4878
+    },
+    {
+     "level": "Professional and technical services",
+     "multiplier": 0.74,
+     "loans": 37017
+    },
+    {
+     "level": "Real estate and rental",
+     "multiplier": 0.57,
+     "loans": 8156
+    },
+    {
+     "level": "Agriculture, forestry, fishing",
+     "multiplier": 0.57,
+     "loans": 6036
+    },
+    {
+     "level": "Health care and social assistance",
+     "multiplier": 0.55,
+     "loans": 37930
+    },
+    {
+     "level": "Finance and insurance",
+     "multiplier": 0.49,
+     "loans": 5879
+    }
+   ]
+  },
+  "size": {
+   "reference": "Up to $150k",
+   "levels": [
+    {
+     "level": "Up to $150k",
+     "multiplier": 1.0,
+     "loans": 178168
+    },
+    {
+     "level": "$150k–$350k",
+     "multiplier": 0.82,
+     "loans": 77209
+    },
+    {
+     "level": "$350k–$1M",
+     "multiplier": 0.6,
+     "loans": 71541
+    },
+    {
+     "level": "$1M–$2M",
+     "multiplier": 0.5,
+     "loans": 26580
+    },
+    {
+     "level": "Over $2M",
+     "multiplier": 0.42,
+     "loans": 12852
+    }
+   ]
+  },
+  "express": {
+   "reference": "0",
+   "levels": [
+    {
+     "level": "0",
+     "multiplier": 1.0,
+     "loans": 195819
+    },
+    {
+     "level": "1",
+     "multiplier": 0.85,
+     "loans": 170531
+    }
+   ]
+  },
+  "age": {
+   "reference": "Existing business",
+   "levels": [
+    {
+     "level": "Startup (loan opens the business)",
+     "multiplier": 1.33,
+     "loans": 46894
+    },
+    {
+     "level": "Not reported",
+     "multiplier": 1.28,
+     "loans": 28021
+    },
+    {
+     "level": "New business (2 years or less)",
+     "multiplier": 1.28,
+     "loans": 36116
+    },
+    {
+     "level": "Existing business",
+     "multiplier": 1.0,
+     "loans": 255318
+    }
+   ]
+  }
+ },
+ "programs": {
+  "7a": {
+   "loans": 323012,
+   "charged_off": 21366,
+   "rate": 6.61,
+   "ci": [
+    6.53,
+    6.7
+   ]
+  },
+  "504": {
+   "loans": 43338,
+   "charged_off": 709,
+   "rate": 1.64,
+   "ci": [
+    1.52,
+    1.76
+   ]
+  }
+ },
+ "lenders_compared": 447,
+ "outside_funnel": {
+  "higher": 16,
+  "lower": 3
+ }
+}

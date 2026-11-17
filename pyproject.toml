@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sba-lender-scout"
+version = "0.1.0"
+description = "Which lenders make SBA loans like yours where you are, and how those loans have performed, from SBA's public loan-level data."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "Grant Bardayan"}]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["sba", "7(a)", "504", "small business lending", "lenders", "charge-off", "sbdc", "foia"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.5"]
+
+[project.scripts]
+sba-scout = "sbascout.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-m 'not network'"
+markers = ["network: downloads the live SBA files"]
+
+[tool.ruff]
+line-length = 130
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "I", "UP"]
+ignore = ["UP007", "UP006", "UP035", "UP045", "B905"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/sbascout/report.py" = ["E501"]
+"src/sbascout/cli.py" = ["E501"]  # user-facing messages read better unwrapped
+"tests/*" = ["E501"]

@@ -1,0 +1,12 @@
+sba-lender-scout
+Copyright 2026 Grant Bardayan
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Data
+----
+The loan records and everything derived from them (analysis/, docs/index.html,
+tests/fixtures/) come from the U.S. Small Business Administration's 7(a) and 504
+loan-level files, published under the Freedom of Information Act at
+https://data.sba.gov/dataset/7a-504-foia. The test sample blanks borrower names and
+street addresses, and the tool never stores them.
