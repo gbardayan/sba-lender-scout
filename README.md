@@ -1,6 +1,6 @@
 # sba-lender-scout
 
-[![ci](https://gh.hhj520.top/GITHUB_USER/sba-lender-scout/actions/workflows/ci.yml/badge.svg)](https://gh.hhj520.top/GITHUB_USER/sba-lender-scout/actions/workflows/ci.yml)
+[![ci](https://gh.hhj520.top/gbardayan/sba-lender-scout/actions/workflows/ci.yml/badge.svg)](https://gh.hhj520.top/gbardayan/sba-lender-scout/actions/workflows/ci.yml)
 
 A small business that needs an SBA loan usually starts by asking which banks actually make loans like that, nearby. Small business advisors spend hours on the same question. sba-lender-scout answers it from SBA's own loan-level records, about a million 7(a) and 504 loans since FY2010. It also answers the follow-up: how those lenders' loans have performed, judged against what their mix of loans predicts.
 
@@ -9,7 +9,7 @@ A small business that needs an SBA loan usually starts by asking which banks act
   <img alt="Funnel plot: each dot is a lender, placed by expected charge-offs (log scale) and the ratio of observed to expected charge-offs; most lenders fall inside the funnel around 1, 16 sit well above it and 3 well below." src="docs/funnel-light.png">
 </picture>
 
-The full report has a lender finder by state and industry, charge-off rates by segment, and this funnel plot. It is at [`docs/index.html`](docs/index.html) and published at https://GITHUB_USER.github.io/sba-lender-scout/.
+The full report has a lender finder by state and industry, charge-off rates by segment, and this funnel plot. It is at [`docs/index.html`](docs/index.html) and published at https://gbardayan.github.io/sba-lender-scout/.
 
 ## Find lenders for a specific loan
 
